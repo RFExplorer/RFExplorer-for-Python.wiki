@@ -7,3 +7,8 @@ This is the main entry point for developers, hackers and advanced users looking 
 For low level protocol details, visit [UART interface specification](https://github.com/RFExplorer/RFExplorer-for-.NET/wiki/RF-Explorer-UART-API-interface-specification)
 
 This is a community-driven project. We are happy to receive contributions and comments, please send us a note or a pull-request to integrate your contributions.
+
+## Cross reference documentation
+
+Library reference documentation: [link](https://web-aruba.arocholl.com/rfexplorer_python/annotated.html)
+
