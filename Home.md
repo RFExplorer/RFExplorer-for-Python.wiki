@@ -8,6 +8,10 @@ For low level protocol details, visit [UART interface specification](https://git
 
 This is a community-driven project. We are happy to receive contributions and comments, please send us a note or a pull-request to integrate your contributions.
 
+## Installing python library
+
+Python is multi-platform, you can easily install RFExplorer with pip: [details](https://github.com/RFExplorer/RFExplorer-for-Python/wiki/Installing-RFExplorer-Python-library)
+
 ## Cross reference documentation
 
 Library reference documentation: [link](https://web-aruba.arocholl.com/rfexplorer_python/annotated.html)
