@@ -14,6 +14,8 @@ Open a terminal as Administrator
 
 >     pip install RFExplorer
 
+![](http://j3.rf-explorer.com/images/stories/RFExplorer/IoT/PythonWindows.png)
+
 ### Prerequisites
 
 * RFExplorer libraries use pySerial, please make sure you have it installed before trying to install RFExplorer
