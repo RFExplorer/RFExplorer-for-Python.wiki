@@ -10,7 +10,7 @@ Open a terminal
 
 Use either pip or pip3 if you are using a different pip install for each Python version.
 
-![](http://j3.rf-explorer.com/images/stories/RFExplorer/IoT/PythonRaspberry.png)
+![](http://j3.rf-explorer.com/images/stories/RFExplorer/IoT/PythonRaspberry_v2.png)
 
 ### Windows
 
