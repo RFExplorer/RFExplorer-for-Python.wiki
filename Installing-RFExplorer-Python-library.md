@@ -4,9 +4,13 @@ RF Explorer Python library can be easily installed with PIP.
 
 ### Linux / Mac / Unix
 
-Open a terminal
+Open a terminal 
 
 >     sudo pip install RFExplorer
+
+Use either pip or pip3 if you are using a different pip install for each Python version.
+
+![](http://j3.rf-explorer.com/images/stories/RFExplorer/IoT/PythonRaspberry.png)
 
 ### Windows
 
