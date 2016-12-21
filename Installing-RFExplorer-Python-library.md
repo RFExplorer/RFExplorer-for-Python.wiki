@@ -14,7 +14,7 @@ Use either pip or pip3 if you are using a different pip install for each Python 
 
 ### Windows
 
-Open a terminal as Administrator
+Open a Command Prompt as Administrator
 
 >     pip install RFExplorer
 
