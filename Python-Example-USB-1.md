@@ -28,7 +28,7 @@ As depicted below (using Windows as example), you will get automatic connection 
 * Some information may depend on the specific device connected and firmware version installed
 * Receiving data scan, with 10 seconds activity displaying default range. For the sake of simplicity, this example does not change default settings defined as 1.180 – 1.220GHz.
 
-![](http://j3.rf-explorer.com/images/stories/RFExplorer/IoT/Python_Example_1_USB.png)
+![](http://j3.rf-explorer.com/images/stories/RFExplorer/IoT/Python_Example_1_USBx.png)
 
 ## Detailed source code description
 
