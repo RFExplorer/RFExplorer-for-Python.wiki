@@ -10,10 +10,12 @@ This is a community-driven project. We are happy to receive contributions and co
 
 Python is multi-platform, you can easily install RFExplorer with pip: [details](https://github.com/RFExplorer/RFExplorer-for-Python/wiki/Installing-RFExplorer-Python-library)
 
-## Cross reference documentation
+## Library documentation
 
-Library reference documentation: [link](https://web-aruba.arocholl.com/rfexplorer_python/annotated.html)
+* An introduction of how the Python library works: [link](https://github.com/RFExplorer/RFExplorer-for-Python/wiki/Python-library-reference)
+* Code Examples: [link](https://github.com/RFExplorer/RFExplorer-for-Python/wiki/Examples-for-Python)
+* Library cross reference documentation: [link](https://web-aruba.arocholl.com/rfexplorer_python/annotated.html)
 
 ## Low level UART reference
 
-The Python library offers a high level, easy to use RFExplorerCommunicator object to interact with your physical RF Explorer device. If you need to extend the library or use additional commands, visit [UART interface specification](https://github.com/RFExplorer/RFExplorer-for-.NET/wiki/RF-Explorer-UART-API-interface-specification)
+The Python library implements a high level, easy to use RFECommunicator object to interact with your physical RF Explorer device. If you need to extend the library or use additional commands, visit [UART interface specification](https://github.com/RFExplorer/RFExplorer-for-.NET/wiki/RF-Explorer-UART-API-interface-specification)
