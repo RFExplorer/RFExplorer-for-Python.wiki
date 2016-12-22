@@ -30,3 +30,16 @@ As depicted below, you will get automatic connection to the IoT board using /dev
 * Receiving data scan, with 10 seconds activity displaying default range. For the sake of simplicity, this example does not change default settings defined as 1.180 – 1.220GHz.
 
 ![](http://j3.rf-explorer.com/images/stories/RFExplorer/IoT/Python_Example_1_IoT.png)
+
+## Detailed source code description
+
+The RF Explorer IoT module is first reset by hardware using 
+
+`objRFE.ResetIOT_HW(True)`
+
+The serial port is automatically detected by using `SERIALPORT = None` as the first argument of `objRFE.ConnectPort(SERIALPORT, BAUDRATE)` call. By specifying a explicit port name, the library will not use autodetection but will try to connect to the specified port instead.
+
+The call to `objRFE.SendCommand_RequestConfigData()` makes the RF Explorer IoT module to send configuration back, and start the sweep scan process. You should see the green activity LED of the RFE IoT MWSUB3G module blinking at the scan speed.
+
+The final step is completed with a while loop, running for 10 seconds (although you can easily change that to run forever, or for a different timeframe)
+
