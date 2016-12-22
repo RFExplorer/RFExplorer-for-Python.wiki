@@ -18,6 +18,15 @@ Open a terminal in your Raspberry Pi and run
 >     sudo python3.5 RFE_Example_IoT_1.py
 
 **Note** you must run all python code in Raspberry Pi as superuser, otherwise the internal Raspberry Pi digital pins cannot be updated as required. This is a specific requirement from Raspberry Pi drivers, not RF Explorer.
+If you forget to use sudo, you will get some error message like this: _Error importing RPi.GPIO!  This is probably because you need superuser privileges.  You can achieve this by using 'sudo' to run your script_
 
 ## Expected results
 
+As depicted below, you will get automatic connection to the IoT board using /dev/ttyAMA0 UART from the Raspberry Pi.
+
+* Firmware version embedded into the RF Explorer IoT module
+* Active connection at 500,000 baud
+* RF Explorer IoT Device serial number
+* Receiving data scan, with 10 seconds activity displaying default range. For the sake of simplicity, this example does not change default settings defined as 1.180 – 1.220GHz.
+
+![](http://j3.rf-explorer.com/images/stories/RFExplorer/IoT/Python_Example_1_IoT.png]
