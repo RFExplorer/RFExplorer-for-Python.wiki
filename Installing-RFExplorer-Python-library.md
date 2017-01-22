@@ -6,7 +6,7 @@ RF Explorer Python library can be easily installed with PIP.
 
 Open a terminal 
 
->     sudo pip install RFExplorer
+>     sudo pip3 install RFExplorer
 
 Use either pip or pip3 if you are using a different pip install for each Python version.
 
