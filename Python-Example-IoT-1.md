@@ -15,6 +15,7 @@ It keeps scanning for 10 seconds then program automatically close.
 
 Open a terminal in your Raspberry Pi and run
 
+>     cd RFE_IoT/py3/examples
 >     sudo python3.5 RFE_Example_IoT_1.py
 
 **Note** you must run all python code in Raspberry Pi as superuser, otherwise the internal Raspberry Pi digital pins cannot be updated as required. This is a specific requirement from Raspberry Pi drivers, not RF Explorer.
