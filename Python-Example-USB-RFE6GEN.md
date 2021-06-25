@@ -1,12 +1,13 @@
 This is a example of using RF Explorer Signal Generator RFE6GEN, based on generator part of [python example 1](https://github.com/RFExplorer/RFExplorer-for-Python/wiki/Python-Example-USB-1)
 
-This example is not available for RF Explorer Signal Generator Combo, for this, use the following examples [python example 1](https://github.com/RFExplorer/RFExplorer-for-Python/wiki/Python-Example-USB-1) and [python example 2](https://github.com/RFExplorer/RFExplorer-for-Python/wiki/Python-Example-USB-2)
+We recommend the following examples [python example 1](https://github.com/RFExplorer/RFExplorer-for-Python/wiki/Python-Example-USB-1) and [python example 2](https://github.com/RFExplorer/RFExplorer-for-Python/wiki/Python-Example-USB-2) to use with RF Explorer Signal Generator Combo.
 
 ## What it does
 
 This code generate a frequency SWEEP and CW signal.
 
 The example begins requesting the default configuration and calibration data of the generator, then set frequency sweep setting; start:400, stop:450MHz, steps:25 and delay between them:200ms and generates frequency sweep during 5 seconds. 
+
 Finally, set CW setting; CW:500MHz, High power switch off and power level:3 and generates CW signal during a further 5 seconds.
 
 ## How to run it
