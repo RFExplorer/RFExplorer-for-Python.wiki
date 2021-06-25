@@ -26,9 +26,14 @@ As depicted below (using Windows as example), you will get automatic connection 
 * Firmware version of the connected RF Explorer device
 * Active connection at 500,000 baud
 * Some information may depend on the specific device connected and firmware version installed
-* Receiving data scan, with 10 seconds activity displaying default range. For the sake of simplicity, this example does not change default settings defined as 1.180 – 1.220GHz.
+* This example is available to test behavior of Spectrum Analyzer or Signal Generator so depending on the device connected the results will be differents.
+> * Spectrum Analyzer: receiving data scan, with 10 seconds activity displaying default range. For the sake of simplicity, this example does not change default settings defined as 1.180 – 1.220GHz.
 
 ![](http://j3.rf-explorer.com/images/stories/RFExplorer/IoT/Python_Example_1_USB_win.png)
+
+> * Signal Generator: generating CW signal during some seconds with specific power and frequency. Note: you should always run this examples with a 50 ohms load into the active RF connector.
+
+![](http://j3.rf-explorer.com/images/stories/RFExplorer/IoT/Python_RFE_Example_USB_1_Gen_win.png)
 
 ## Detailed source code description
 
