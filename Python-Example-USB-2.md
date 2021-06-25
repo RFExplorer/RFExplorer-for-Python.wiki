@@ -29,7 +29,7 @@ As depicted below (using Windows as example), you will get automatic connection 
 * Firmware version of the connected RF Explorer device
 * Active connection at 500,000 baud
 * Some information may depend on the specific device connected and firmware version installed
-* This example tests the behavior of Spectrum Analyzer or Signal Generator so depending on the device connected the results will be different.
+* Depending on the device connected - Spectrum Analyzer or Signal Generator - the results will be different.
   * Spectrum Analyzer: receiving data scan, for each specific range, displaying amplitude peak captured value for each sweep range.
 
   ![](http://j3.rf-explorer.com/images/stories/RFExplorer/IoT/Python_Example_2_USB_win.png)
