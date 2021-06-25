@@ -8,9 +8,9 @@ This code generate a frequency SWEEP and CW signal.
 
 The example begins requesting the default configuration and calibration data of the generator.
 
-Then set frequency sweep setting; start:400, stop:450MHz, steps:25 and delay between them:200ms and generates frequency sweep during 5 seconds. 
+Then sets frequency sweep setting; start:400, stop:450MHz, steps:25 and delay between them:200ms and generates frequency sweep during 5 seconds. 
 
-Finally, set CW setting; CW:500MHz, High power switch off and power level:3 and generates CW signal during a further 5 seconds.
+Finally, sets CW setting; CW:500MHz, High power switch off and power level:3 and generates CW signal during a further 5 seconds.
 
 ## How to run it
 
