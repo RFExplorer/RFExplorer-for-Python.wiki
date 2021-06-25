@@ -1,4 +1,4 @@
-This is a example of using RF Explorer Signal Generator RFE6GEN, based on generator part[python example 1](https://github.com/RFExplorer/RFExplorer-for-Python/wiki/Python-Example-USB-1)
+This is a example of using RF Explorer Signal Generator RFE6GEN, based on generator part [python example 1](https://github.com/RFExplorer/RFExplorer-for-Python/wiki/Python-Example-USB-1)
 
 This example is not available for RF Explorer Signal Generator Combo, for this, use the following examples [python example 1](https://github.com/RFExplorer/RFExplorer-for-Python/wiki/Python-Example-USB-1) and [python example 2](https://github.com/RFExplorer/RFExplorer-for-Python/wiki/Python-Example-USB-2)
 
