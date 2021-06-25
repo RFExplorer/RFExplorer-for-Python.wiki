@@ -37,6 +37,6 @@ As depicted below (using Windows as example), you will get automatic connection 
 
 ## Detailed source code description
 
-Initialization details and basic structure is the same as Example 1.
+Initialization details and basic structure is the same as Example 1 and Example 2.
 
 However, the main difference is that there is no control over kind of Signal Generator connected; RFE6GEN or Combo. Although you can use Signal Generator Combo, this example is designed to use with RFE6GEN.
