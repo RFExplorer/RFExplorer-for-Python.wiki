@@ -30,12 +30,13 @@ As depicted below (using Windows as example), you will get automatic connection 
 * Active connection at 500,000 baud
 * Some information may depend on the specific device connected and firmware version installed
 * This example tests the behavior of Spectrum Analyzer or Signal Generator so depending on the device connected the results will be different.
-  * Receiving data scan, for each specific range, displaying amplitude peak captured value for each sweep range.
+  * Spectrum Analyzer: receiving data scan, for each specific range, displaying amplitude peak captured value for each sweep range.
 
   ![](http://j3.rf-explorer.com/images/stories/RFExplorer/IoT/Python_Example_2_USB_win.png)
 
+  * Signal Generator: generating first a amplitude sweep and then a frequency sweep during some seconds with specific power and frequency. Note: you should always run this examples with a 50 ohms load into the active RF connector.
 
-  ![](http://j3.rf-explorer.com/images/stories/RFExplorer/IoT/Python_Example_2_USB_win.png)
+  ![](http://j3.rf-explorer.com/images/stories/RFExplorer/IoT/Python_RFE_Example_USB_2_Gen_win.png)
 
 ## Detailed source code description
 
