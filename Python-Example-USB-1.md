@@ -3,9 +3,11 @@ This is a very simple, “Hello World” equivalent example to understand how RF
 
 ## What it does
 
-Initializes the RF module, then request configuration details and check for peak signal value in Amplitude and Frequency within the default RF scanning range.
+In the case a Spectrum Analyzer is connected, initializes the RF module, then request configuration details and check for peak signal value in Amplitude and Frequency within the default RF scanning range.
 
 It keeps scanning for 10 seconds then program automatically close.
+
+In the case a Signal Generator is connected, sets a specific frequency and power setting and generates a CW signal during 5 seconds.
 
 ## How to run it
 
