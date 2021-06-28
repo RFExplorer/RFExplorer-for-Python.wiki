@@ -1,14 +1,16 @@
-This is a more advanced example of using RF Explorer Spectrum Analyzer, based on [python example 1](https://github.com/RFExplorer/RFExplorer-for-Python/wiki/Python-Example-USB-1)
+This is a more advanced example of using RF Explorer Spectrum Analyzer or Signal Generator, based on [python example 1](https://github.com/RFExplorer/RFExplorer-for-Python/wiki/Python-Example-USB-1)
 
 The main limitation of Example 1 is the selection of frequency range. In that example used default configuration and not actually selected by specific code.
 
 ## What it does
 
-This code configures multiple different scan start/stop frequency ranges, iteratively displaying captured peak signal result on each one of them.
+In the case a Spectrum Analyzer is connected, this code configures multiple different scan start/stop frequency ranges, iteratively displaying captured peak signal result on each one of them.
 
 The example begins requesting the default configuration of the analyzer, then set it to 500-600MHz scan, gets one sweep and reconfigures for 600-700MHz, etc - repeat up to 900MHz limit, then close.
 
 Note: depending of your RF Explorer device model, may not support this specific frequency range. In that case please update code start/stop range to adapt to your specific model.
+
+In the case a Signal Generator is connected, generates, first, a frequency sweep and then amplitude sweep during 5 seconds each.
 
 ## How to run it
 
