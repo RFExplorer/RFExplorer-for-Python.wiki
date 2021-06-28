@@ -1,4 +1,4 @@
-This example shows how easily you can drive a RF Explorer Spectrum Analyzer using the Python library. 
+This example shows how easily you can drive a RF Explorer Spectrum Analyzer or Signal Generator using the Python library. 
 This is a very simple, “Hello World” equivalent example to understand how RF Explorer Python library works.
 
 ## What it does
