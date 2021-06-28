@@ -20,7 +20,7 @@ Note: depending of your RF Explorer device model, may not support this specific 
 
 Open a terminal or command line in your OS and run 
 
->     python3.5 RFE_Example_USB_2.py
+>     python3.5 RFE6GEN_Example_USB.py
 
 ## Expected results
 
