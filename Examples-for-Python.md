@@ -12,6 +12,6 @@ Examples for RF Explorer USB can be used by all RF Explorer Handheld and RackPro
 
 These examples work when connecting a RF Explorer device into a USB port of a Windows, Mac or Linux computer.
 
-* [Example USB 1 (Analyzer)](https://github.com/RFExplorer/RFExplorer-for-Python/wiki/Python-Example-USB-1)
-* [Example USB 2 (Analyzer)](https://github.com/RFExplorer/RFExplorer-for-Python/wiki/Python-Example-USB-2)
-* [Example USB 3 (Generator)](https://github.com/RFExplorer/RFExplorer-for-Python/wiki/Python-Example-USB-3)
+* [Example USB 1 (Analyzer or Generator)](https://github.com/RFExplorer/RFExplorer-for-Python/wiki/Python-Example-USB-1)
+* [Example USB 2 (Analyzer or Generator)](https://github.com/RFExplorer/RFExplorer-for-Python/wiki/Python-Example-USB-2)
+* [Example USB 3 (Generator RFE6GEN)](https://github.com/RFExplorer/RFExplorer-for-Python/wiki/Python-Example-USB-RFE6GEN)
