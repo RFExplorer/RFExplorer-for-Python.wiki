@@ -14,7 +14,7 @@ Python is multi-platform, you can easily install RFExplorer with pip: [details](
 
 * An introduction of how the Python library works: [link](https://github.com/RFExplorer/RFExplorer-for-Python/wiki/Python-library-reference)
 * Code Examples: [link](https://github.com/RFExplorer/RFExplorer-for-Python/wiki/Examples-for-Python)
-* Library cross reference documentation: [link](https://web-aruba.arocholl.com/rfexplorer_python/annotated.html)
+* Library cross reference documentation: [link](https://j3.rf-explorer.com/pythonAPI/annotated.html)
 
 ## Low level UART reference
 
