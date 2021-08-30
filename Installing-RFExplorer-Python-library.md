@@ -27,7 +27,7 @@ Open a Command Prompt as Administrator
 
 # Updating RFExplorer library
 
-Add _--upgrade (or -U)_ at the end of the previous commands. An example for Windows command.
+Add _--upgrade_ (or _-U_) at the end of the previous commands. An example for Windows command.
 
 >     pip install RFExplorer --upgrade
 
