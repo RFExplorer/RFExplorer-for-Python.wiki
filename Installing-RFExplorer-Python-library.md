@@ -20,16 +20,16 @@ Open a Command Prompt as Administrator
 
 ![](http://j3.rf-explorer.com/images/stories/RFExplorer/IoT/PythonWindows.png)
 
-## Updating RFExplorer library
-
-Add --upgrade (or -U) at the end of the previous command. Example for Windows command
-
->     pip install RFExplorer --upgrade
-
 ### Prerequisites
 
 * RFExplorer libraries use pySerial, please make sure you have it installed before trying to install RFExplorer
 * Python 3.5 or later is required, please make sure to have and run the right version of Python. If you use an older version of Python, you can still install Python 3.5 and use multiple Python environments in the same computer.
+
+# Updating RFExplorer library
+
+Add --upgrade (or -U) at the end of the previous commands. An example for Windows command.
+
+>     pip install RFExplorer --upgrade
 
 # Examples
 
