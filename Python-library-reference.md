@@ -44,7 +44,7 @@ However, if you have only one device connected, you can use None as argument of 
 
 After successfully connected to the device, you can send commands and receive data. Sending commands is easy, but for correct communication you need to regularly call to the processing loop. Check next section for more details.
 
-To know more about all functions, properties and classes available in the RF Explorer Python library, please check [class reference online](https://web-aruba.arocholl.com/rfexplorer_python/annotated.html).
+To know more about all functions, properties and classes available in the RF Explorer Python library, please check [class reference online](https://j3.rf-explorer.com/pythonAPI/annotated.html).
 
 ## Understanding the processing loop
 
